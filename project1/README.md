@@ -43,21 +43,19 @@ rideventure/
 ## Screenshot
 
 ### Halaman Utama
-![Halaman Utama 1](images/P1_Dasboard1.png)
-![Halaman Utama 2](images/P1_Dashboard2.png)
+![Halaman Utama 1](../images/P1_Dasboard1.png)
+![Halaman Utama 2](../images/P1_Dashboard2.png)
 
 ### Halaman Detail Informasi
-![Detail 1](images/P1_DetailHal1.png)
-![Detail 2](images/P1_DetailHal2.png)
-![Detail 3](images/P1_DetailHal3.png)
+![Detail 1](../images/P1_DetailHal1.png)
+![Detail 2](../images/P1_DetailHal2.png)
+![Detail 3](../images/P1_DetailHal3.png)
 
 ### Halaman Login
-![Login](images/P1_Login.png)
+![Login](../images/P1_Login.png)
 
 ### Halaman Registrasi
-![Registrasi](images/P1_Register.png)
+![Registrasi](../images/P1_Register.png)
 
 ### Halaman Menu Utama
-![Menu Utama](images/P1_MainMenu.png)
-
----
+![Menu Utama](../images/P1_MainMenu.png)
