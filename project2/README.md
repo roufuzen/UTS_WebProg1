@@ -38,17 +38,33 @@ Contoh body POST:
 
 ## Hasil Uji (Postman / Bruno)
 
-### GET semua data
-<!-- tempel screenshot -->
+### GET - Semua Data
+`GET /api/touring`
 
-### GET by id
-<!-- tempel screenshot -->
+![GET all](../images/P2_GETall.png)
 
-### POST
-<!-- tempel screenshot -->
+### GET - Berdasarkan ID
+`GET /api/touring/{id}`
 
-### PUT
-<!-- tempel screenshot -->
+![GET by id](../images/P2_GETbyId.png)
 
-### DELETE
-<!-- tempel screenshot -->
+### POST - Tambah Data
+`POST /api/touring`
+
+Sebelum:
+
+![POST before](../images/P2_POSTbefore.png)
+
+Sesudah:
+
+![POST after](../images/P2_POSTafter.png)
+
+### PUT - Ubah Data
+`PUT /api/touring/{id}`
+
+![PUT](../images/P2_PUT.png)
+
+### DELETE - Hapus Data
+`DELETE /api/touring/{id}`
+
+![DELETE](../images/P2_DEL.png)
