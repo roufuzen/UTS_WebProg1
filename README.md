@@ -1,6 +1,6 @@
 # Rideventure
 
-Repository tugas **UTS** yang berisi dua project: **Project 1** (website company profile) dan **Project 2** (CRUD API). Keduanya mengangkat tema perusahaan fiktif **Rideventure**, penyelenggara event touring motor di Indonesia.
+Repository tugas **UTS** yang berisi dua project: **Project 1** (website company profile) dan **Project 2** (CRUD API). Keduanya mengangkat tema perusahaan **Rideventure**, penyelenggara event touring motor di Indonesia.
 
 ---
 
