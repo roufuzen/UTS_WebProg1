@@ -47,7 +47,6 @@ Website company profile Rideventure yang terdiri dari:
 4. **Halaman Registrasi**: validasi kolom kosong dan konfirmasi password.
 5. **Halaman Menu Utama**: hanya bisa dibuka setelah berhasil login.
 
-Footer di semua halaman memakai format `@Copyright by NPM_NAMA MAHASISWA KELAS`.
 
 **Akun demo untuk login:**
 
