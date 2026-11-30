@@ -11,8 +11,7 @@ Repository tugas **UTS** yang berisi dua project: **Project 1** (website company
 | **Nama** | Abdurrouf Faiz Al Farisyi |
 | **NIM** | 24552011258 |
 | **Kelas** | TIF RP 24 E CNS |
-| **Mata Kuliah** | [isi nama mata kuliah] |
-| **Dosen Pengampu** | [isi nama dosen] |
+| **Mata Kuliah** | Web Programming I |
 
 ---
 
