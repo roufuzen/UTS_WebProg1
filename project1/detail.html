@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RIDEVENTURE — Detail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav scrolled">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html"><span class="brand-mark">R</span> RIDE<span>VENTURE</span></a>
+      <div class="d-flex gap-2">
+        <a class="btn btn-outline-light btn-sm px-3" href="login.html">Login</a>
+        <a class="btn btn-orange btn-sm px-3" href="registrasi.html">Join Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="detail-page">
+    <div class="container">
+      <a href="index.html" class="btn-back">← Kembali ke Beranda</a>
+      <div id="detailContent"></div>
+    </div>
+  </div>
+
+  <footer class="page-footer">
+    © Copyright by 24552011258 Abdurrouf Faiz Al Farisyi TIF RP 24 E CNS
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const id = parseInt(params.get("id"));
+    const item = dataTouring.find(d => d.id === id);
+    const content = document.getElementById("detailContent");
+
+    if (item) {
+      document.title = `RIDEVENTURE — ${item.title}`;
+      content.innerHTML = `
+        <img src="${item.image}" class="detail-hero-img" alt="${item.title}">
+        <p class="section-kicker">TOURING DETAIL</p>
+        <h1 class="detail-title">${item.title}</h1>
+        <div class="detail-meta">
+          <div class="detail-meta-item">Meeting Point<strong>${item.meeting_point}</strong></div>
+          <div class="detail-meta-item">Destinasi<strong>${item.destination}</strong></div>
+          <div class="detail-meta-item">Tanggal<strong>${formatDate(item.event_date)}</strong></div>
+          <div class="detail-meta-item">Harga<strong>${formatPrice(item.price)}</strong></div>
+        </div>
+        <hr style="border-color:rgba(255,255,255,0.08); margin-bottom:24px;">
+        <p class="section-kicker" style="margin-bottom:8px;">RUTE</p>
+        <p class="detail-body" style="margin-bottom:20px;">${item.route}</p>
+        <p class="section-kicker" style="margin-bottom:8px;">DESKRIPSI</p>
+        <p class="detail-body">${item.description}</p>
+      `;
+    } else {
+      content.innerHTML = `
+        <div style="text-align:center; padding:60px 0;">
+          <p class="section-kicker">404</p>
+          <h2>Informasi tidak ditemukan</h2>
+          <p class="muted mt-2">Silakan pilih informasi melalui Halaman Utama.</p>
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>
