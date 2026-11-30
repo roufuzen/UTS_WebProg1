@@ -43,19 +43,21 @@ rideventure/
 ## Screenshot
 
 ### Halaman Utama
-<!-- screenshot-utama: tempel screenshot halaman utama di sini -->
+![Halaman Utama 1](images/P1_Dasboard1.png)
+![Halaman Utama 2](images/P1_Dashboard2.png)
 
 ### Halaman Detail Informasi
-<!-- screenshot-detail: tempel screenshot halaman detail di sini -->
+![Detail 1](images/P1_DetailHal1.png)
+![Detail 2](images/P1_DetailHal2.png)
+![Detail 3](images/P1_DetailHal3.png)
 
 ### Halaman Login
-<!-- screenshot-login: tempel screenshot halaman login di sini -->
+![Login](images/P1_Login.png)
 
 ### Halaman Registrasi
-<!-- screenshot-registrasi: tempel screenshot halaman registrasi di sini -->
+![Registrasi](images/P1_Register.png)
 
 ### Halaman Menu Utama
-<!-- screenshot-menu: tempel screenshot halaman menu utama setelah login di sini -->
+![Menu Utama](images/P1_MainMenu.png)
 
 ---
-@Copyright by 24552011258 Abdurrouf Faiz Al Farisyi TIF RP 24 E CNS
